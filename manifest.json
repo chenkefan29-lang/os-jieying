@@ -1,0 +1,17 @@
+{
+  "name": "操作系统 · 结婴工作台",
+  "short_name": "OS结婴台",
+  "description": "操作系统前八章核心考点、408高频题库、3套100分全真模拟与5大算法演武台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070d10",
+  "theme_color": "#070d10",
+  "icons": [
+    {
+      "src": "hanli_avatar.jpg",
+      "sizes": "256x256",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
